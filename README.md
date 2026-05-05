@@ -42,4 +42,4 @@ npm run deploy
 ```
 
 Your app will be available at:
-`https://<your-username>.github.io/ex342website/`
+`https://prashanthgl.github.io/ex342-visual-guide/`
