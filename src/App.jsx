@@ -20,7 +20,7 @@ export default function App() {
   const closeSidebar = () => setSidebarOpen(false)
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <div className="app-layout">
         {/* Mobile overlay */}
         {sidebarOpen && (
