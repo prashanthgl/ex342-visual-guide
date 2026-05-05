@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://<your-username>.github.io/ex342website/",
+  "homepage": "https://prashanthgl.github.io/ex342website/",
   "description": "Interactive study guide for Red Hat EX342 certification",
   "scripts": {
     "dev": "vite",
